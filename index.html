@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffd6e7">
+
+    <title>A Little Universe Made for Moka 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <style>
+#birthdayCountdown {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: linear-gradient(135deg, #2b123d, #8e397c, #e879ad);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+#birthdayCountdown h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#birthdayCountdown p {
+    font-size: 18px;
+}
+
+#countdownTimer {
+    font-size: 35px;
+    font-weight: bold;
+    margin: 25px 0;
+    letter-spacing: 3px;
+}
+
+#birthdayCountdown .heart {
+    font-size: 55px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+</style>
+
+<div id="birthdayCountdown">
+    <div class="heart">💗</div>
+    <h1>Something Magical Is Coming...</h1>
+    <p>Dear Moka, your special moment is almost here!</p>
+    <div id="countdownTimer">Loading...</div>
+    <p>23 December • 12:00 AM 🎂</p>
+    <p>Made with endless love 💕</p>
+</div>
+
+<script>
+const targetDate = new Date("2026-12-23T00:00:00+02:00").getTime();
+   
+    const screen = document.getElementById("birthdayCountdown");
+    const timer = document.getElementById("countdownTimer");
+
+    function updateCountdown() {
+        const remaining = targetDate - Date.now();
+
+       if (remaining <= 0) {
+    screen.remove();
+    document.body.style.overflow = "";
+
+    const celebration = document.createElement("div");
+    celebration.id = "birthdayCelebration";
+
+    celebration.innerHTML = `
+        <div class="fireworks">🎆 ✨ 🎇</div>
+        <h1>HAPPY 19TH BIRTHDAY!</h1>
+        <h2>MY DEAREST MOKA 💗</h2>
+        <p>Today, the world celebrates someone truly special!</p>
+        <p>May your life always sparkle with happiness ✨</p>
+        <button id="celebrationStart">Open Your Surprise 💗</button>
+    `;
+
+    document.body.appendChild(celebration);
+
+    document.getElementById("celebrationStart").onclick = function () {
+        celebration.remove();
+        document.getElementById("startBtn").click();
+    };
+
+    return;
+}
+
+        const hours = Math.floor(remaining / 3600000);
+        const minutes = Math.floor((remaining % 3600000) / 60000);
+        const seconds = Math.floor((remaining % 60000) / 1000);
+
+        timer.textContent =
+            String(hours).padStart(2, "0") + " : " +
+            String(minutes).padStart(2, "0") + " : " +
+            String(seconds).padStart(2, "0");
+    }
+
+    document.body.style.overflow = "hidden";
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+})();
+</script>
+
+    <div class="stars"></div>
+
+    <!-- INTRO -->
+
+    <div class="intro" id="intro">
+<div class="intro-photo-container">
+    <div class="intro-photo-glow"></div>
+
+    <img
+        src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_25_26 PM.webp"
+        alt="Moka Birthday"
+        class="intro-photo"
+    >
+
+    <span class="intro-star star-one">✨</span>
+    <span class="intro-star star-two">💗</span>
+    <span class="intro-star star-three">⭐</span>
+</div>
+       
+        <h1>A Little Universe</h1>
+
+        <h2>Made for Moka</h2>
+
+        <p>Someone special deserves something magical...</p>
+
+        <button id="startBtn">
+            Open Your Surprise 💗
+        </button>
+
+    </div>
+
+
+    <main id="mainContent" class="hidden">
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+           <div class="hero-photo-container">
+    <img
+        src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_33_04 PM.png"
+        alt="Moka Birthday"
+        class="hero-photo"
+    >
+    <span class="hero-heart">💗</span>
+    <span class="hero-sparkle">✨</span>
+</div>
+
+            <p class="small-title">Today is all about you</p>
+
+            <h1>Happy Birthday</h1>
+
+            <h2>My Beautiful Moka</h2>
+
+            <p>
+                You are not just a friend,
+                you are a beautiful part of my universe.
+            </p>
+
+            <div class="birthday-cake">🎂</div>
+
+        </section>
+
+
+        <!-- 19TH BIRTHDAY CELEBRATION -->
+
+        <section class="age-celebration">
+
+            <p class="age-top">🎀 A SPECIAL DAY FOR A SPECIAL GIRL 🎀</p>
+
+            <h2>THE PRETTIEST GIRL JUST TURNED</h2>
+
+            <div class="age-number">
+                19
+            </div>
+
+            <h3>HAPPY 19TH BIRTHDAY, MOKA! 💗</h3>
+<div class="balloons-container">
+    <span>🎈</span>
+    <span>🎀</span>
+    <span>🎈</span>
+    <span>💗</span>
+    <span>🎈</span>
+     <span>💗</span>
+    <span>🎈</span>
+     <span>🎈</span>
+     <span>💗</span>
+    <span>🎈</span>
+    <span>💗</span>
+    <span>🎈</span>
+     <span>💗</span>
+    <span>🎈</span>
+    <span>🎀</span>
+      <span>💗</span>
+</div>
+
+        </section>
+
+
+        <!-- WISH -->
+
+        <section class="wish">
+
+            <h2>A Wish From My Heart 💗</h2>
+
+            <p>
+                May Allah bless your life with endless happiness,
+                protect your beautiful heart, grant you success
+                in everything you dream of, and fill your days
+                with love, peace, and countless blessings.
+            </p>
+
+            <p>
+                May all your wishes come true,
+                and may every coming year be more beautiful than the last.
+            </p>
+
+            <h3>You deserve all the happiness in the world! ✨</h3>
+
+        </section>
+
+
+        <!-- PERSONAL MESSAGE -->
+
+        <section class="message">
+
+            <h2>A Little Message From My Heart 💌</h2>
+
+            <div class="letter">
+
+                <p dir="rtl">
+
+                    فاضل ساعات قليلة على اكتمال القمر 🥹💗💗💗🫂🫶🏻🥳🥳🥳🥳🥳
+
+                    <br><br>
+
+                    كل سنة وأنتِ طيبة يا أختي وصاحبة عمري،
+                    النهاردة مش يوم عادي ده اليوم اللي نورتي فيه الدنيا،
+                    والأجمل إنه أول عيد ميلاد ليكي وإحنا سوا..
+                    ويا رب ميكونش الأخير ونفضل دايمًا مع بعض العمر كله 🥹🫂🤍✨
+
+                    <br><br>
+
+                    رغم إننا لسه في بداياتنا سوا،
+                    بس أنتِ بقيتي أغلى عندي من الدنيا كلها،
+                    وبقيتي الأخت والضهر والسند اللي بتسند عليه.
+
+                    <br><br>
+
+                    عايزاكي تعرفي إني عمري ما أحب أشوفك زعلانة
+                    أو متضايقة ولو لحظة،
+                    ومش بحب أي حد في الدنيا يضايقك أو يجي عليكي،
+                    لأن ضحكتك عندي بالدنيا وما فيها 🥹❤❤❤🥳
+
+                    <br><br>
+
+                    سنة جديدة بتبدأ في عمرك وأنا بدعي ربنا من قلبي
+                    إنها تكون أحلى وأجمل سنة عليكي،
+                    وتحققّي فيها كل اللي بتتمنيه وأكتر.
+
+                    <br><br>
+
+                    بحبك أوي أوي،
+                    وربنا يديمك نعمة في حياتي وميحرمنيش من وجودك أبدًا.
+                    🎂🎈❤️
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORIES -->
+
+      <section id="memories" class="memories-3d">
+    <h2>Our Little Memory Universe ✨</h2>
+    <p class="memory-subtitle">
+        Every picture holds a little piece of happiness 💗
+    </p>
+
+    <!-- Birthday Highlight -->
+    <div class="birthday-highlight">
+        <div class="birthday-glow"></div>
+
+        <img
+            src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_26_00 PM.webp"
+            alt="Moka Birthday"
+            class="birthday-main-photo"
+            data-caption="The birthday girl herself! 🎂💗"
+        >
+
+        <div class="birthday-photo-label">
+            ✨ Our Birthday Star ✨
+        </div>
+    </div>
+
+    <!-- 3D Gallery -->
+    <div class="memory-gallery-container">
+        <button class="gallery-arrow prev-arrow" id="prevMemory">
+            ❮
+        </button>
+
+        <div class="memory-3d-scene">
+            <div class="memory-3d-ring" id="memoryRing">
+
+                <!-- Existing 6 photos -->
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/0cafcf7b-5c85-42e8-9924-66fbde1e850d.webp" alt="Memory 1">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/6f2be385-e686-411c-89c5-d8b2426efa06.webp" alt="Memory 2">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/9b5097f3-79b6-4678-bb96-cd75d1ef1767.webp" alt="Memory 3">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/94519155-a575-454c-bf2a-1a7990e31843.webp" alt="Memory 4">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/c8e7a6d7-cef4-4f51-8e84-35fd658df4b5.webp" alt="Memory 5">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/cfd96b26-1dc0-4b06-8812-eaae0906444c.webp" alt="Memory 6">
+                </div>
+
+                <!-- New 8 photos -->
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_26_28 PM.webp" alt="Memory 7">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_26_00 PM.webp" alt="Memory 8">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_25_51 PM.webp" alt="Memory 9">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_26_22 PM.webp" alt="Memory 10">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/c8e7a6d7-cef4-4f51-8e84-35fd658df4b5.webp" alt="Memory 11">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_25_26 PM.webp" alt="Memory 12">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_25_40 PM.webp" alt="Memory 13">
+                </div>
+
+                <div class="memory-3d-card">
+                    <img src="Moka_Memories/ChatGPT Image Dec 22, 2026, 08_33_20 PM.png" alt="Memory 14">
+                </div>
+
+            </div>
+        </div>
+
+        <button class="gallery-arrow next-arrow" id="nextMemory">
+            ❯
+        </button>
+    </div>
+
+    <p class="gallery-hint">
+        Drag the memories or use the arrows to explore 💕
+    </p>
+</section>
+
+<!-- Gallery Lightbox -->
+<dialog id="memoryLightbox" class="memory-lightbox">
+    <button class="lightbox-close" id="closeMemoryLightbox">×</button>
+    <img id="lightboxPhoto" src="" alt="Moka Memory">
+    <p id="lightboxCaption">A beautiful memory 💗</p>
+</dialog>
+
+<!-- SECRET SURPRISE -->
+
+<section class="secret-surprise">
+
+    <div class="secret-icon">🎁</div>
+
+    <h2>A Little Secret for You 💌</h2>
+
+    <p>There is something special waiting for you...</p>
+
+    <button id="secretBtn">
+        Open Your Secret Message 💗
+    </button>
+
+    <div id="secretMessage" class="secret-message hidden">
+
+        <h2>To My Beautiful Moka 🥹❤️</h2>
+
+        <p dir="rtl">
+            يا أجمل صدفة وأحلى نعمة في حياتي،
+            مهما كتبت ومهما قلت مش هعرف أوصف مكانتك عندي.
+            أتمنى تفضلي دايمًا مبسوطة وضحكتك منورة الدنيا،
+            وأكون دايمًا جنبك في كل لحظة حلوة وصعبة.
+            بحبك يا موكا، وكل سنة وإنتِ أجمل حاجة في حياتي. 🥹💗
+        </p>
+
+        <h3>Forever Your Hager ❤️</h3>
+
+    </div>
+
+</section>
+
+<!-- BIRTHDAY WISHES -->
+
+<section class="birthday-wishes">
+
+    <div class="wish-stars">✨ 🌙 💗 ✨</div>
+
+    <h2>19 Looks Beautiful on You, Moka! 🎀</h2>
+
+    <p>
+        A new chapter, a new adventure, and a thousand beautiful dreams.
+    </p>
+
+    <div class="wish-box">
+
+        <div class="wish-gift">🌠</div>
+
+        <h3>Make a Wish, Beautiful! 💗</h3>
+
+        <p>Close your eyes, make a wish, and press the button.</p>
+
+        <button id="makeWishBtn">
+            Make a Wish ✨
+        </button>
+
+        <div id="wishResult" class="wish-result hidden">
+            <h3>Your wish deserves to come true! 🥹💗</h3>
+            <p>
+                May this year bring you closer to every dream
+                your heart is holding. Never stop shining, Moka!
+            </p>
+            <div>🎂 🎀 💕 🦋 ✨</div>
+        </div>
+
+    </div>
+
+</section>
+        <!-- FINAL -->
+
+        <section class="final">
+
+        <div class="intro-photo-container">
+    <div class="intro-photo-glow"></div>
+
+    <img
+        src="Moka_Memories/c8e7a6d7-cef4-4f51-8e84-35fd658df4b5.webp"
+        alt="Our Birthday Girl"
+        class="intro-photo"
+    >
+
+    <span class="intro-star star-one">✨</span>
+    <span class="intro-star star-two">💗</span>
+    <span class="intro-star star-three">⭐</span>
+</div>
+
+            <h2>Keep Shining, My Moon</h2>
+
+            <p>
+                The world is more beautiful with you in it.
+            </p>
+
+            <h1>Love You, Moka! 💗</h1>
+
+            <p class="signature">
+                Made with love by Hager ❤️
+            </p>
+
+        </section>
+<!-- LOVE LETTER GIFT BOX -->
+
+<section class="gift-section" id="gift">
+
+    <h2>A Special Gift For You, Moka 💗</h2>
+
+    <p class="gift-subtitle">
+        There's something special waiting for you...
+    </p>
+
+    <div class="gift-container" id="giftContainer">
+
+        <div class="gift-box" id="giftBox">
+
+            <div class="gift-lid">
+                <div class="gift-bow">🎀</div>
+            </div>
+
+            <div class="gift-body">
+                <div class="gift-ribbon"></div>
+                <div class="gift-ribbon-horizontal"></div>
+            </div>
+
+        </div>
+
+        <p class="gift-click-text" id="giftClickText">
+            Tap to open your little surprise 💌
+        </p>
+
+    </div>
+
+    <!-- THE LETTER -->
+
+    <div class="letter-overlay" id="letterOverlay">
+
+        <div class="letter-paper">
+
+            <button class="close-letter" id="closeLetter">×</button>
+
+            <div class="letter-decoration">💗 ✨ 💗</div>
+
+            <h2>Our Story Started With a Little Coincidence...</h2>
+
+            <p class="letter-intro">
+                To My Dearest Moka,
+                <br>
+                A little letter from my heart to yours...
+            </p>
+
+            <div class="letter-content">
+
+        <p>
+بقالنا أربع شهور بالضبط كنت ماشية في الجامعة عادي، لحد ما وقفتني بنوتة وبدأت تحكي معايا في حاجة تخص الكلية، وفجأة صحابي جم شدوني ومشينا من غير ما أكمل كلامي معاها، ولما روحت وفضلت أفتكر الموقف دخلت الجروب وقلبت فيه بدور على أي رقم ليها، لحد ما لقيته وبعتلها وقلت لها أنا هاجر اللي كانت واقفة معاكي، وبقينا نتكلم في الدراسة لحد ما صحابي شجعوني أكتر والمحادثة الأولى طالت بينا حوالي ساعتين، ساعتين فتحوا باب ما كنتش متخيلة إن وراه كل القرب ده، وكأن الكلمة اللي اتقالت في ثانية كانت بتستأذن تدخل حياتي وتستقر.
+</p>
+
+<h3>الطريق والمسابقات والحلم 💗</h3>
+
+<p>
+ومن بعدها بقينا نتقابل في الجامعة وننزل مسابقات سوا، وربنا جمعنا في جروب وعملنا تيم، وحتى الحلم اللي كنت بحلم بيه شاركتني فيه خطوة بخطوة، كأنها ما دخلتش تتفرج من بعيد، دخلت تشيل معايا وتصدقني وتفكرني إني أقدر، وفي وسط الزحمة والتعب بقت هي الونس اللي بيخفف اليوم ويخلي الخطوة أسهل، حتى الأيام اللي كانت بتتقّل على قلبي كانت بتعدي أخف لمجرد إن في حد فاهم وموجود.
+</p>
+
+<h3>ما وراء الصحوبية ✨</h3>
+
+<p>
+الحلو فيها إنها ما وقفتش عند حدود ضحكة في بريك ولا مصلحة مشتركة في مشروع، كبرت جوه التفاصيل الصغيرة، في نظرة تطمين قبل ما أتكلم، وفي إنك تحسي إنك مش لوحدك وسط أي فوضى، ومع الوقت بقيت أستنى وجودها زي ما بنستنى حاجة بتصلّح مزاج اليوم من غير مجهود.
+</p>
+
+<h3>الأخت والوعد 💌</h3>
+
+<p>
+ومكنتش أعرف إن الصدفة الخفيفة دي هتكبر وتبقى أكتر من أخت وصاحبة، ولا إن وجودها في حياتي هيبقى حلم من أحلامي اللي اتحققت في أربع شهور بس كأنهم عمر كامل، بحبك أوي يا موكا وعمري ما هزعل منك وواثقة إنك قدها وهتوصلي لأنك مش بس صاحبة إنتِ أخت، ومهما كبرت خطاوينا هيفضل في قلبي مكان ثابت ليكِ ما يتغيرش.
+</p>
+
+<h3>يوم ميلادك ووجودك 🎂</h3>
+
+<p>
+في اليوم ده بالذات بفتكر إن الدنيا أحياناً بتهدينا أشخاص مش عشان نعدّي بيهم وخلاص، عشان نعرف بيهم معنى الأمان، وجودك في سنتك الجديدة مش مجرد رقم بيزيد في العمر، ده امتداد لضحكة صادقة ولحلم لسه ليه بقية، وربنا يحفظلك قلبك ويكتبلك دايماً ناس تشبه نقاءك.
+</p>
+
+<h3>اللي جاي أحلى 🌷</h3>
+
+<p>
+لسه في محطات كتير ما وصلنالهاش، ولسه في نجاحات هتتحكي وإحنا بنضحك على أول يوم وقفنا فيه في الممر، وأنا من دلوقتي شايفة اسمك في أماكن تليق بيكي، وهفضل واقفة في صفك مهما الدنيا لفت بينا.
+</p>
+
+<h3>لغة التفاهم 💞</h3>
+
+<p>
+الغريب والجميل في علاقتنا إننا ما احتجناش سنين عشان نفهم بعض، في حاجات بتعدي بينا من غير شرح طويل، كأن في اتفاق خفي إننا نكون لبعض سند وقت ما الدنيا تضيق، وإننا نعرف إمتى نتكلم وإمتى نكتفي بوجود بعض.
+</p>
+
+<h3>أثرها في طريقي ⭐</h3>
+
+<p>
+وجودك ما غيّر بس يومي، غيّر إحساسي بالشراكة نفسها، خلى فكرة إن في حد يمشي جنبك في حلمك مش كلام كبير ولا شعار، بقت حقيقة لمستها في كل مرة وقفتي فيها ومفيش حاجة عطلتك عن إنك تكوني قد الكلمة.
+</p>
+
+<h3>دعوة لآخر العمر 🤍</h3>
+
+<p>
+ربنا يكتبلك في سنتك الجديدة راحة بال ما تتعكرش، وخطوات ثابتة توصل بيها لكل اللي نفسك فيه، ويفضل ضحكنا سوا هو نفس الضحك اللي بدأ من ممر صغير في الجامعة.
+</p>
+
+<p>
+أكتر حاجة بتضحكني لما أفتكرها هي الكواليس اللي محدش شايفها غيرنا، فكرة إننا بنبدأ جادين وبنحاول نرتب كل حاجة، وفجأة جملة صغيرة أو نكتة في غير وقتها تقلب الجو وتخلينا نرجع نبدأ من الأول وإحنا بنضحك، كواليس بتثبت إن الصحبة الحقيقية بتبان في الهزار مش في الرسميات بس.
+</p>
+
+<h3>وقت التوتر والانكسار 🫂</h3>
+
+<p>
+مش كل الأيام كانت صور حلوة ولا إنجازات بتتصور، في أيام عدت علينا والذهن مشتت والوقت ضيق والحمل أكبر من طاقتنا، بس وجودك في اللحظات دي كان بيمنعني أقع، صوتك وهو بيقول «هنعديها» كان كفاية يرجّع لي نفسي من غير وعظ ولا كلام كبير.
+</p>
+
+<h3>عزة نفس وامتنان 💗</h3>
+
+<p>
+في ناس بتدخل حياتنا وتاخد ولا تدي، وفي ناس بتدي لدرجة تخليكِ تتحرجي من كتر الامتنان، وإنتِ من النوع اللي بيحط نفسه في الصف الأول عشان يحمي اللي بيحبه، ومن غير ما يطلب مقابل ولا يستنى تصفيق.
+</p>
+
+<h3>بصمة في التفاصيل 🌸</h3>
+
+<p>
+بقيت ألمحك في حاجات ملهاش علاقة بالجامعة خالص، في فكرة مشروع تيجي في دماغي فأقول «دي هتعجب ملك»، وفي كلمة حلوة أسمعها فأحفظها عشان أقولهالك، كأنك بقيتِ معيار للي يليق بيا واللي أتمناه لغيري.
+</p>
+
+<h3>أخت مش بالدم 💕</h3>
+
+<p>
+لو حد سألني إيه الفرق بين صاحبة وأخت هقوله إن الصاحبة ممكن تتفهم بالغلط، إنما الأخت بتتسامح حتى قبل ما تغلط، وإنتِ عديتي المرحلة دي من بدري، بقيتِ أختي اللي أمانها سابق أي كلام.
+</p>
+
+<h3>رسالة لقلبك في يومك 🎀</h3>
+
+<p>
+في عيد ميلادك مش بدعيلك بس إن الأيام تضحكلك، بدعيلك إن قلبك يفضل خفيف زي ما هو، وإن كل تعب صبرتِ عليه يلاقي باب يتفتحله فجأة، وإنك دايماً تلاقي ناس تشبهك في الصدق، ويفضل اسمك منور في كل مكان تدخليه، بحبك أوي يا موكا وعمري ما هزعل منك.
+</p>
+
+            </div>
+
+            <div class="letter-signature">
+                Forever Your Sister,
+                <br>
+                Hager 💗
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- 19 REASONS SECTION -->
+
+<section class="reasons-section" id="reasons">
+
+    <div class="reasons-header">
+        <span class="reasons-small-title">A LITTLE SOMETHING FOR YOU</span>
+
+        <h2>19 Reasons Why You're Special 💗</h2>
+
+        <p>
+            19 little reasons, and a million more that words can't explain.
+        </p>
+    </div>
+
+    <div class="reasons-counter">
+        <span id="reasonsOpened">0</span> / 19 Reasons Discovered 💕
+    </div>
+
+    <div class="reasons-grid" id="reasonsGrid">
+
+        <!-- Hearts generated by JavaScript -->
+
+    </div>
+
+    <div class="reason-popup" id="reasonPopup">
+
+        <div class="reason-card">
+
+            <button class="reason-close" id="reasonClose">×</button>
+
+            <div class="reason-big-heart">💗</div>
+
+            <span id="reasonNumber">Reason 01</span>
+
+            <h3 id="reasonTitle">You're Amazing</h3>
+
+            <p id="reasonText"></p>
+
+            <div class="reason-decoration">✨ 💕 ✨</div>
+
+        </div>
+
+    </div>
+
+    <p class="reasons-footer">
+        And even 19 reasons will never be enough to describe you. 💗
+    </p>
+
+</section>
+<!-- OUR FRIENDSHIP TIMELINE -->
+
+<section class="timeline-section" id="timeline">
+
+    <div class="timeline-header">
+
+        <span class="timeline-label">
+            OUR LITTLE STORY ✨
+        </span>
+
+        <h2>From Strangers To Sisters 💗</h2>
+
+        <p>
+            Every beautiful story has a beginning...
+            and ours started with a little coincidence.
+        </p>
+
+    </div>
+
+    <div class="timeline-container">
+
+        <div class="timeline-line"></div>
+
+        <!-- MEMORY 1 -->
+
+        <div class="timeline-item left">
+
+            <div class="timeline-dot">🌸</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">🌷</div>
+
+                <span class="timeline-number">CHAPTER 01</span>
+
+                <h3>The First Meeting</h3>
+
+                <p>
+                    A little moment in the university
+                    that changed everything.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="The First Meeting"
+                    data-message="من أربع شهور كنت ماشية في الجامعة عادي، وفجأة وقفتني بنوتة وبدأت تحكي معايا في حاجة تخص الكلية. مكنتش أعرف إن اللحظة الصغيرة دي هتكون بداية حكاية جميلة أوي، وإن البنت دي هتبقى موكا، واحدة من أغلى الناس في حياتي. 💗">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 2 -->
+
+        <div class="timeline-item right">
+
+            <div class="timeline-dot">💬</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">💌</div>
+
+                <span class="timeline-number">CHAPTER 02</span>
+
+                <h3>Two Hours of Talking</h3>
+
+                <p>
+                    One message turned into hours
+                    of beautiful conversations.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="Our First Conversation"
+                    data-message="لما روحت فضلت أفتكر الموقف، ودورت عليكي في الجروب لحد ما لقيت رقمك وبعتلك. بدأنا نتكلم في الدراسة، وفجأة المحادثة الأولى طالت حوالي ساعتين! ساعتين كانوا بداية قرب مكنتش متخيلة إنه هيكبر بالشكل ده. 🥹">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 3 -->
+
+        <div class="timeline-item left">
+
+            <div class="timeline-dot">🎀</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">💗</div>
+
+                <span class="timeline-number">CHAPTER 03</span>
+
+                <h3>The Beginning of Us</h3>
+
+                <p>
+                    Slowly, a stranger became
+                    someone I couldn't imagine my days without.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="The Beginning of Us"
+                    data-message="بدأنا نتقابل في الجامعة ونتكلم أكتر، ومع كل يوم كان في حاجة جديدة بتقربنا من بعض. بقيتي جزء من تفاصيل يومي، ووجودك بقى من الحاجات اللي بستناها وأفرح بيها. 💕">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 4 -->
+
+        <div class="timeline-item right">
+
+            <div class="timeline-dot">🏆</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">🌟</div>
+
+                <span class="timeline-number">CHAPTER 04</span>
+
+                <h3>Dreams & Competitions</h3>
+
+                <p>
+                    We didn't just share moments,
+                    we started sharing dreams.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="Dreams & Competitions"
+                    data-message="نزلنا مسابقات سوا، وربنا جمعنا في جروب وعملنا تيم، وحتى الحلم اللي كنت بحلم بيه شاركتيني فيه خطوة بخطوة. كنتي بتشجعيني وتصدقيني وتفكريني إني أقدر، وده شيء عمري ما هنساه. 🏆">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 5 -->
+
+        <div class="timeline-item left">
+
+            <div class="timeline-dot">🫂</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">🤍</div>
+
+                <span class="timeline-number">CHAPTER 05</span>
+
+                <h3>My Safe Person</h3>
+
+                <p>
+                    Someone who made difficult days
+                    feel a little easier.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="My Safe Person"
+                    data-message="في وسط الزحمة والتعب بقيتي الونس اللي بيخفف اليوم، والصوت اللي يطمني لما الدنيا تضيق. وجودك جنبي خلاني أحس إني مش لوحدي، وإن في حد ممكن أفهمه ويفهمني من غير كلام كتير. 🫂">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 6 -->
+
+        <div class="timeline-item right">
+
+            <div class="timeline-dot">👭</div>
+
+            <div class="timeline-card">
+
+                <div class="timeline-icon">💞</div>
+
+                <span class="timeline-number">CHAPTER 06</span>
+
+                <h3>Four Months, A Lifetime</h3>
+
+                <p>
+                    Only four months,
+                    but memories that feel like years.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="Four Months, A Lifetime"
+                    data-message="أربع شهور بس، لكن بالنسبالي كانوا عمر كامل من الضحك والمواقف والذكريات. مكنتش متخيلة إن صدفة صغيرة ممكن تكبر وتبقى أكتر من صاحبة، وتتحول لأخت ليها مكان ثابت في قلبي. 💗">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MEMORY 7 -->
+
+        <div class="timeline-item left">
+
+            <div class="timeline-dot">🎂</div>
+
+            <div class="timeline-card birthday-timeline-card">
+
+                <div class="timeline-icon">🎉</div>
+
+                <span class="timeline-number">CHAPTER 07</span>
+
+                <h3>Happy 19th, Moka!</h3>
+
+                <p>
+                    A new year, more dreams,
+                    and a friendship I will always treasure.
+                </p>
+
+                <button class="timeline-btn"
+                    data-title="Happy 19th Birthday, Moka!"
+                    data-message="كل سنة وإنتِ طيبة يا موكا، ويارب سنتك الجديدة تكون مليانة فرحة ونجاح وراحة بال. لسه قدامنا محطات كتير ونجاحات أكتر، ولسه هنضحك ونفتكر أول يوم اتقابلنا فيه. بحبك أوي يا أختي. 🎂💗">
+                    Open Memory 💌
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TIMELINE POPUP -->
+
+    <div class="timeline-popup" id="timelinePopup">
+
+        <div class="timeline-popup-card">
+
+            <button id="closeTimelinePopup">×</button>
+
+            <div class="popup-heart">💗</div>
+
+            <h2 id="timelinePopupTitle"></h2>
+
+            <p id="timelinePopupMessage"></p>
+
+            <div class="popup-stars">✨ 💕 ✨</div>
+
+        </div>
+
+    </div>
+
+    <div class="timeline-ending">
+        <h2>And Our Story Is Still Being Written... 💗</h2>
+        <p>This is only the beginning, Moka.</p>
+    </div>
+
+</section>
+<!-- VOICE MESSAGE SECTION -->
+
+<section class="voice-section" id="voiceMessage">
+
+    <div class="voice-content">
+
+        <span class="voice-label">A MESSAGE FROM MY HEART 💗</span>
+
+        <h2>If My Heart Could Speak...</h2>
+
+        <p class="voice-subtitle">
+            Sometimes words are not enough,
+            so I saved a little piece of my heart for you.
+        </p>
+
+        <div class="vinyl-container" id="vinylContainer">
+
+            <div class="vinyl-record" id="vinylRecord">
+
+                <div class="vinyl-center">
+                    💗
+                </div>
+
+            </div>
+
+            <div class="vinyl-decoration">✨</div>
+
+        </div>
+
+        <div class="sound-waves" id="soundWaves">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <button class="voice-play-btn" id="voicePlayBtn">
+            ▶ Play My Message
+        </button>
+
+        <p class="voice-status" id="voiceStatus">
+            A little surprise waiting for you...
+        </p>
+
+        <p class="voice-ending">
+            "I hope you always remember how special you are to me." 💕
+        </p>
+<!-- OUR FRIENDSHIP PLAYLIST -->
+
+<div class="playlist-header">
+    <h2>Our Friendship Playlist 🎧💗</h2>
+    <p>Three songs, one beautiful friendship.</p>
+</div>
+
+<div class="youtube-song">
+
+    <h3>💕 Count on Me – Bruno Mars</h3>
+
+    <iframe
+        width="100%"
+        height="180"
+        src="https://www.youtube.com/embed/6k8cpUkKK4c"
+        title="Count on Me"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<div class="youtube-song">
+
+    <h3>🥹 إنتي أختي مش صاحبتي</h3>
+
+   <iframe
+    id="songPlayer2"
+    width="100%"
+    height="180"
+    src="https://www.youtube.com/embed/H0S1awxe-7o?enablejsapi=1"
+    title="إنتي أختي مش صاحبتي"
+    allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="youtube-song">
+
+    <h3>💗 Our Third Special Song</h3>
+
+<iframe
+    id="songPlayer3"
+    width="100%"
+    height="180"
+    src="https://www.youtube.com/embed/wOZPbwrf_Bs?enablejsapi=1"
+    title="Our Third Special Song"
+    allowfullscreen>
+</iframe>
+</div>
+
+    </div>
+
+</section>
+    </main>
+
+<!-- MUSIC BUTTON -->
+
+<button id="musicBtn" class="music-btn" aria-label="Play friendship playlist">
+    🎵
+</button>
+
+<div id="youtubePlayer" style="position: fixed; left: -9999px; width: 1px; height: 1px;"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
